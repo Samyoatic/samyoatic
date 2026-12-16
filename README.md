@@ -3,14 +3,26 @@
 <!--
 **Samyoatic/samyoatic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# My GitHub Learning Repo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A practice repository where I'm learning Git and GitHub basics.
+
+## About
+
+I'm a product designer learning to read and understand code. This repo is where I practise commits, branches and pull requests.
+
+## What's inside
+
+- `index.html`: my first hand-written page
+- `README.md`: this file
+
+## How to view it
+
+Open `index.html` in your browser.
+
+## What I'm learning
+
+- [x] Creating a repository
+- [ ] Commits and history
+- [ ] Branches
+- [ ] Pull requests
